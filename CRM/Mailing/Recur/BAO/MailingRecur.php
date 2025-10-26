@@ -180,6 +180,6 @@ class CRM_Mailing_Recur_BAO_MailingRecur extends CRM_Mailing_Recur_DAO_MailingRe
 
   public static function isRecurringMailing($mailing_id){
     $instance = new self;
-    return (boolean) $instance->get('mailing_id', $mailing_id);
+    return (bool) $instance->get('mailing_id', $mailing_id);
   }
 }
