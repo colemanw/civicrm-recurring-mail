@@ -56,13 +56,13 @@
 
   angular.module('crmMailing').directive('crmMailingBlockScheduleRecurOption', function() {
     return {
-      templateUrl: CRM.resourceUrls['civicrm-recurring-mail'] + '/ang/crmMailingBlockScheduleRecurOption.html',
+      templateUrl: '~/crmMailingBlockScheduleRecurOption.html',
     };
   });
 
   angular.module('crmMailing').directive('crmMailingRecurSchedule', function() {
     return {
-      templateUrl: CRM.resourceUrls['civicrm-recurring-mail'] + '/ang/crmMailingRecurSchedule.html',
+      templateUrl: '~/crmMailingRecurSchedule.html',
       controller: 'crmMailingRecurScheduleCtrl',
     };
   });

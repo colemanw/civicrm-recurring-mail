@@ -1,5 +1,6 @@
 <?php
 return array(
   'js'=>'ang/recurring-mail.js',
-  'css'=>'ang/recurring-mail.css'
+  'css'=>'ang/recurring-mail.css',
+  'partials' => ['ang'],
 );

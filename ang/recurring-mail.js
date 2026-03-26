@@ -4,7 +4,7 @@
 
   recurringMail.directive('crmMailingBlockScheduleRecurOption', function() {
     return {
-      templateUrl: CRM.resourceUrls['civicrm-recurring-mail'] + '/ang/blockScheduleRecurOption.html',
+      templateUrl: '~/blockScheduleRecurOption.html',
       controller: function($scope, crmApi){
         var initialized = false;
         $scope.$watch('schedule', function() {
@@ -37,7 +37,7 @@
 
   recurringMail.directive('crmMailingRecurrenceWidget', function() {
     return {
-      templateUrl: CRM.resourceUrls['civicrm-recurring-mail'] + '/ang/recurrenceWidget.html',
+      templateUrl: '~/recurrenceWidget.html',
     };
   });
 
